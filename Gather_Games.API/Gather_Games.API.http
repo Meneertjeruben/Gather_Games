@@ -1,0 +1,6 @@
+@Gather_Games.API_HostAddress = http://localhost:5119
+
+GET {{Gather_Games.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

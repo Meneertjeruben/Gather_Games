@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Gather_Games.API/Gather_Games.API.csproj" />
+  <Project Path="Gather_Games.Application/Gather_Games.Application.csproj" />
+  <Project Path="Gather_Games.Domain/Gather_Games.Domain.csproj" />
+  <Project Path="Gather_Games.Shared/Gather_Games.Shared.csproj" />
+</Solution>
